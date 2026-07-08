@@ -1,4 +1,4 @@
-### Mechanical Design Report
+# Mechanical Design Report
 
 ## 1. Chassis
 * Material: Lightweight and durable Aluminum box frame.
